@@ -13,6 +13,9 @@ nav,header div,footer{display:flex;justify-content:space-between;align-items:cen
 nav{padding:1.44rem 0;font-size:.97rem;font-weight:800;border-bottom:1px solid #42708c}
 nav span{letter-spacing:.14em}header div{padding:2.3rem 0}
 a{color:var(--mint);text-underline-offset:.2em}a:focus-visible{outline:.2rem solid var(--sun);outline-offset:.4rem}
+h2 strong{display:inline-block}a.store{display:inline-flex;align-items:center;min-height:3rem;max-width:100%;padding:.62rem 1.07rem;margin:.2rem 0 .35rem;border-radius:.68rem;background:var(--sun);color:var(--ink);font-weight:800;line-height:1.35;text-decoration:none}
+a.store::after{content:"";margin-left:.85rem;border:solid currentColor;border-width:0 .16rem .16rem 0;padding:.22rem;transform:rotate(-45deg)}
+a.store:hover,a.store:focus-visible{background:var(--mint)}
 h1,h2,h3{line-height:1.22;letter-spacing:-.03em;margin:0}
 h1{font-size:clamp(2rem,6.5vw,3.65rem);font-weight:950}
 h1 strong,h2 strong{color:var(--sun)}h2{font-size:clamp(1.6rem,5.2vw,2.1rem)}
@@ -54,6 +57,7 @@ svg{width:25%;height:auto;transform:rotate(7deg);filter:drop-shadow(0 .62rem .5r
 <section id="en">
 <h2>How to play <strong>Trick Yard</strong></h2>
 <p>Try 30 bottle tricks with one thumb. All five sets are open from the start. Tap the grid in the top left to choose a trick.</p>
+<p><a class="store" href="https://play.google.com/store/apps/details?id=com.wongram.trickyard">Install on Google Play</a></p>
 <ol>
 <li>Touch the lower half of the screen. Slide up along the suggested path. Swipe farther for distance, faster for spin, and angle left or right to steer.</li>
 <li>Pause your finger to aim. With the guide on, a mint indicator shows a promising release. Lift your finger to throw. Slide back to your starting point to cancel.</li>
@@ -70,6 +74,7 @@ svg{width:25%;height:auto;transform:rotate(7deg);filter:drop-shadow(0 .62rem .5r
 <section id="ko" lang="ko">
 <h2>보틀 플립 트릭야드 <strong>플레이 방법</strong></h2>
 <p>처음부터 5개 세트의 미션 30개를 자유롭게 고를 수 있습니다. 왼쪽 위의 모아보기 버튼으로 원하는 미션을 찾아보세요.</p>
+<p><a class="store" href="https://play.google.com/store/apps/details?id=com.wongram.trickyard">Google Play에서 설치하기</a></p>
 <ol>
 <li>화면 아래에 손가락을 대고 점선을 따라 위로 쓸어 올리세요. 길게 쓸수록 멀리 날아가고, 빠르게 쓸수록 많이 회전합니다. 좌우로 기울이면 방향이 바뀝니다.</li>
 <li>손가락을 멈춘 채 조준할 수 있습니다. 가이드를 켜면 착지가 예상될 때 민트색으로 바뀝니다. 손을 떼면 던지고, 시작점으로 돌아가서 떼면 취소합니다.</li>
